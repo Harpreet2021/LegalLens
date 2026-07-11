@@ -1,0 +1,15 @@
+STANDARD CONSULTING SERVICES AGREEMENT
+
+This Agreement is made between TechLaunch Consultants Inc. ("Company") and Independent Contractor ("Consultant").
+
+1. Services. Consultant agrees to perform software development services as specified in Exhibit A. The Company reserves the unilateral right to reject any deliverables for any reason, in its sole discretion.
+
+2. Intellectual Property. All work product, software code, designs, and materials created by the Consultant specifically for the Company under this agreement shall belong exclusively to the Company immediately upon creation, regardless of whether payment has been made. Consultant retains ownership of pre-existing tools and libraries used in performance of the services.
+
+3. Payment Terms. The Company shall pay invoices within ninety (90) days of receipt (Net 90). The Company may withhold payment indefinitely for any disputed amounts.
+
+4. Limitation of Liability. Neither party shall be liable for indirect, incidental, or consequential damages. The total liability of either party for direct damages shall be capped at the total amount of fees paid to the Consultant under this Agreement.
+
+5. Non-Solicitation. During the term of this agreement and for a period of twenty-four (24) months thereafter, Consultant agrees not to solicit or hire any employees, clients, or partners of the Company.
+
+6. Termination. The Company may terminate this agreement with five (5) days written notice. The Consultant may terminate this agreement with thirty (30) days written notice.

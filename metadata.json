@@ -1,0 +1,6 @@
+{
+  "name": "LegalLens",
+  "description": "An AI-powered legal document analyzer that highlights risky clauses, summarizes obligations, and suggests negotiation strategies for agreements and contracts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

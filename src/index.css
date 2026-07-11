@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-dark-bg: #0b0f19;
+  --color-dark-surface: #131b2e;
+  --color-dark-card: #1a233d;
+  --color-dark-border: #243256;
+  --color-glow-primary: rgba(79, 70, 229, 0.15);
+  --color-glow-secondary: rgba(147, 51, 234, 0.15);
+}
+
+/* Base body styles to force premium dark mode */
+body {
+  background-color: var(--color-dark-bg);
+  color: #f8fafc; /* slate-50 */
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbars for all elements */
+* {
+  scrollbar-width: auto;
+  scrollbar-color: #3b5288 #131b2e;
+}
+
+/* Custom Webkit scrollbar styles for a clean, futuristic interface */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #131b2e;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b5288;
+  border-radius: 9999px;
+  border: 2px solid #131b2e;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4f6cae;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(19, 27, 46, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(36, 50, 86, 0.6);
+}
+
+/* Subtle glow effects */
+.glow-indigo {
+  box-shadow: 0 0 25px -5px rgba(99, 102, 241, 0.2), 0 0 15px -5px rgba(99, 102, 241, 0.1);
+}
+
+.glow-purple {
+  box-shadow: 0 0 25px -5px rgba(168, 85, 247, 0.2), 0 0 15px -5px rgba(168, 85, 247, 0.1);
+}
+
+/* Text background gradient */
+.text-gradient {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
